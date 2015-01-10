@@ -1,1 +1,1 @@
-Welcome to the bluefire wiki!
+Welcome to the bluefire wiki! It is currently under construction. Stay tuned!
