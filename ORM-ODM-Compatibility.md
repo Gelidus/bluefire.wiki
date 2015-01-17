@@ -1,6 +1,6 @@
 ## ORM/ODM Compatibility
 
-Bluefire now supports [Sequelize](http://sequelizejs.com/) as only ORM.
+Bluefire currently supports [Sequelize](http://sequelizejs.com/) as only ORM.
 
 See their tutorials or Bluefire examples on how to use it.
 
