@@ -1,10 +1,18 @@
 **This wiki page is under construction**
 
-### Recommendation for testing
+## Voting for changes
+
+You can vote and comment on the changes that will be made to the bluefire via [Trello](https://trello.com/b/tltmSctv/bluefire). This is currently the best feedback from you.
+
+Todo: trello markings, priorities
+
+## Recommendation for testing
 
 While trying to tweak Bluefire or fix things, please download following things:
 
-- todo: add things to download
+- `npm install` in your bluefire directory if you first downloaded with --production switch
+- install [inotify-tools](https://github.com/rvoicilas/inotify-tools/wiki) package for your system (needed for wall.sh)
+- `sudo npm install -g mocha` to get mocha testing framework
 
 After that, go to directory with _bluefire_ and start _wall.sh_ script. This script will watch for any changes done to the bluefire folder and run the tests at any change done. This way, you will know you haven't done any major damage to the framework.
 
