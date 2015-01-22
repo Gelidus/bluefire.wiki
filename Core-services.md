@@ -2,7 +2,7 @@
 
 Bluefire core provides some basic services which can be used when using non-structured approach or extending functionality. All core services are registered in global application Injector.
 
-_Don't use service names starting with $ sign. These names are reserved by the framework!_
+_Don't create service names starting with $ sign. These names are reserved by the framework!_
 
 **Main Core Services**:
 - *$connection* - provides Connection API for the TCPAcceptor or TCPConnector.
