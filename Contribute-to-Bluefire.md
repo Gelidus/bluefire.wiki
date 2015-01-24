@@ -4,7 +4,12 @@
 
 You can vote and comment on the changes that will be made to the bluefire via [Trello](https://trello.com/b/tltmSctv/bluefire). This is currently the best feedback from you.
 
-Todo: trello markings, priorities
+Trello markings:
+- green - currently working on it
+- orange - partially done, needs more time ( see in comments what's going on )
+- red - first priority items, new version should have 0 of these
+- blue - optimization or minor bug fixes needed
+
 
 ## Recommendation for testing
 
