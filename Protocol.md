@@ -2,7 +2,7 @@
 
 ## Why protocol?
 
-While using TCP/IP, we must realize it's _not_ packet protocol, but stream protocol. That means, your packet can be torn into multiple TCP/IP packets. That's why Bluefire uses it's own protocol above TCP/IP.
+While using TCP/IP, we must realize, it's _not_ packet protocol, but stream protocol. That means, your packet can be torn into multiple TCP/IP packets. That's why Bluefire uses it's own protocol _above_ TCP/IP.
 
 ## Modifications
 
