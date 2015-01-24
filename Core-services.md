@@ -9,6 +9,7 @@ _Don't create service names starting with $ sign. These names are reserved by th
 - *$router* - handles routes, their controllers and/or actions.
 - *$service* - provides Services API for databases, models, cache services etc.
 - *$taskmgr* - stores tasks that can be performed on the given context (eg. session or some service)
+- *$protocol* - current protocol that should be used to send and receive packets
 
 Example usage in non-structured approach:
 ```coffeescript
