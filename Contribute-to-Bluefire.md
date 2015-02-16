@@ -13,14 +13,24 @@ Trello markings:
 
 ## Recommendation for testing
 
-While trying to tweak Bluefire or fix things, please download following things:
+While trying to tweak or fix things inside Bluefire, you may need to do following things:
 
+**Install dev tools:**
 - `npm install` in your bluefire directory if you first downloaded with --production switch
 - install [inotify-tools](https://github.com/rvoicilas/inotify-tools/wiki) package for your system (needed for wall.sh)
 - `sudo npm install -g mocha` to get mocha testing framework
 
-After that, go to directory with _bluefire_ and start _wall.sh_ script. This script will watch for any changes done to the bluefire folder and run the tests at any change done. This way, you will know you haven't done any major damage to the framework.
+**Start it up:**
+- any changes to bluefire will auto-start tests
+```bash
+./wall.sh
+```
 
-## I found bug and fixed it for me, what to do now?
+**Alternative approach without auto-testing**
+```bash
+npm test
+```
 
-Please use issue tracking on github or feel free to contact me with your findings.
+## I found bug and fixed it, what to do now?
+
+Please use issue tracking on github, pull requests or feel free to contact me with your bugs.
