@@ -1,12 +1,5 @@
 ## ORM/ODM Compatibility
 
-Bluefire currently supports [Sequelize](http://sequelizejs.com/) as only ORM.
+Since version 0.3, bluefire has integrated [Waterline](https://github.com/balderdashy/waterline).
 
-MongooseJS may be supported (maybe with limited access). Not tested yet!
-
-See their tutorials or Bluefire examples on how to use it.
-
-### Future Compatibility
-
-- [mongoosejs](http://mongoosejs.com/) (mongodb)
-- [bookshelfjs](http://bookshelfjs.org/) (PostgreSQL, MySQL, SQLite3)
+See Waterlines documentation for informations. 
