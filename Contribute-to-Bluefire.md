@@ -26,7 +26,7 @@ While trying to tweak or fix things inside Bluefire, you may need to do followin
 ./wall.sh
 ```
 
-**Alternative approach without auto-testing**
+If you find this script too aggressive (you save a lot), just use:
 ```bash
 npm test
 ```
