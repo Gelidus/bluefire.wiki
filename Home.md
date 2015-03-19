@@ -3,6 +3,7 @@
 ### Wiki contents
 - **Guides**
   - [Step by step guide](https://github.com/Gelidus/bluefire/wiki/Step--by-step-guide)
+  - [Injections guide](https://github.com/Gelidus/bluefire/wiki/Injections-guide)
 
 - **User defined content**
   - [Models](https://github.com/Gelidus/bluefire/wiki/Models)
