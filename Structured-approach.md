@@ -21,7 +21,7 @@ Folder that stores all configuration files. There configurations are auto-loaded
 Basic configuration file may look like this (with default packetbuddy parser):
 ```coffee
 module.exports = {
-	configuration: "debug" # may also be release
+	environment: "dev" # may also be prod
 
 	port: 8888
 }
