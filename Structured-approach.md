@@ -30,7 +30,7 @@ module.exports = {
 You may also want to communicate using _XML_. You should use **packetbuddyxml** instead, while config may look like this:
 ```coffee
 module.exports = {
-	configuration: "debug" # debug, release
+	environment: "dev" # dev or some kind of your environment
 
 	port: 8888
 	
