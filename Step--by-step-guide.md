@@ -24,6 +24,8 @@ Notice the "Head" object of configuration file. This part will be attached to ev
 
 There are two namespaces, ClientPackets and ServerPackets. Each of them represents packets sent by them. 
 
+> Note: dont forget commas(,) at the start of each new attribute.
+
 ```coffee
 module.exports = {
   Head: [
@@ -46,4 +48,21 @@ module.exports = {
 }
 ```
 
-## Writing Ping packet controller
+## Writing Ping Controller
+
+All controllers in Bluefire project belong into _controllers_ folder. Now, let's create a new file in this folder, called _PingController.coffee_. Remember, everything in Bluefire is _Class_
+
+```coffee
+module.exports = class PingController
+
+  ###
+    Inject services and models you need in the ping controller here
+  ###
+  consturctor: () ->
+
+  onPing: (session, data) ->
+    # do something with data that was received from session
+    console.log("Got ping back from id[#{session.id}]! value[#{data["value"]}]")
+    # send it back
+    session.send("Ping", data)
+```
